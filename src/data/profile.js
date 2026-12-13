@@ -2,7 +2,7 @@ export const profile = {
   name: 'Zcendreigh T. Desoloc',
   role: 'Information Technology Student · Asia Pacific College',
   tagline: 'I troubleshoot computer hardware and software, and I build and plan apps.',
-  photo: 'images/Profile.jpg',
+  photo: 'images/Image profile.jpg',
   email: 'ztdesoloc@student.apc.edu.ph',
 }
 
